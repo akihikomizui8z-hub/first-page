@@ -1,0 +1,12 @@
+body {
+  background-color: rgb(101, 58, 4);
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  color: aliceblue
+}
+h1 {
+  font-size: 3em
+  font-weight: 700
+}
+p {
+  font-size: 1.5em
+}
